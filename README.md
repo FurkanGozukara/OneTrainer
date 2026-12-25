@@ -1,3 +1,76 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# OneTrainer: SDXL and Stable Diffusion Fine Tuning Presets
+
+**A trainer with a desktop interface for full fine tuning, LoRA and embeddings. SECourses has SDXL presets with the same quality for 8.5 GB, 13.5 GB and 17 GB of VRAM.**
+
+<a href="https://www.patreon.com/posts/96028218"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="OneTrainer SDXL Fine-Tuning Best Presets: DreamBooth on 8.5 GB VRAM"></a>
+<a href="https://furkangozukara.com/apps/onetrainer-sdxl-fine-tuning-best-presets-dreambooth-on-8-5-gb-vram/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=0t5l6CP9eBg"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[OneTrainer SDXL Fine-Tuning Best Presets: DreamBooth on 8.5 GB VRAM](https://www.patreon.com/posts/96028218)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [Nerogar/OneTrainer](https://github.com/Nerogar/OneTrainer)
+
+OneTrainer by Nerogar trains Stable Diffusion models through a desktop interface, with masked training, automatic backups and image augmentation.
+
+This copy is from April 2024 and links our full tutorial. The SECourses installers for Windows and Massed Compute set up the current OneTrainer from its original repository and add our SDXL presets, training concepts and setup screenshots.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=0t5l6CP9eBg"><img src="https://img.youtube.com/vi/0t5l6CP9eBg/maxresdefault.jpg" width="100%" alt="Train Stable Diffusion on 15 Photos of Your Face: Full SDXL Fine-Tuning With OneTrainer (2024)"></a><br><a href="https://www.youtube.com/watch?v=0t5l6CP9eBg"><b>Train Stable Diffusion on 15 Photos of Your Face: Full SDXL Fine-Tuning With OneTrainer (2024)</b></a><br><a href="https://furkangozukara.com/videos/train-stable-diffusion-on-15-photos-of-your-face-full-sdxl-fine/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=yPOadldf6bI"><img src="https://img.youtube.com/vi/yPOadldf6bI/maxresdefault.jpg" width="100%" alt="How To Properly Setup OneTrainer Concepts And Some Other Options - Quick Tutorial Before Big One"></a><br><a href="https://www.youtube.com/watch?v=yPOadldf6bI"><b>How To Properly Setup OneTrainer Concepts And Some Other Options - Quick Tutorial Before Big One</b></a><br><a href="https://furkangozukara.com/videos/how-to-properly-setup-onetrainer-concepts-and-some-other-options/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [OneTrainer SDXL Fine-Tuning Best Presets: DreamBooth on 8.5 GB VRAM](https://furkangozukara.com/apps/onetrainer-sdxl-fine-tuning-best-presets-dreambooth-on-8-5-gb-vram/): OneTrainer Stable Diffusion XL (SDXL) fine-tuning presets and installers; three presets with the same quality, from 8.5 GB VRAM to the fastest 17 GB.
+- [LoRA and Fine-Tuning Training: Kohya, Musubi Tuner, OneTrainer, AI Toolkit](https://furkangozukara.com/topics/lora-training/): Train your own LoRAs and full checkpoints (FLUX, Qwen Image, Wan, SDXL, SD 1.5): 1-click trainer installers, the best configs, full tutorials and our training research.
+- [AI Model Training Tutorials: LoRA, DreamBooth & Fine-Tuning (Kohya, OneTrainer)](https://furkangozukara.com/playlists/master-stable-diffusion-dreambooth/): Train AI image and video models on your own photos: LoRA training, DreamBooth and full fine-tuning for Stable Diffusion, SDXL, FLUX, Qwen Image, Wan and more.
+- [How to Train a LoRA on a Low VRAM GPU (6 GB and 8 GB)](https://furkangozukara.com/guides/train-lora-on-low-vram-gpu/): Train LoRA on low VRAM GPU cards with 6 GB or 8 GB. See which models and trainers fit, how block swap and FP8 cut VRAM, and how to free VRAM before you start.
+- [LoRA Training & AI Model Fine Tuning 2027: Train Your Own AI](https://furkangozukara.com/courses/lora-training-and-ai-model-fine-tuning-2027-train-your-own-ai/): Fine-tune FLUX, Qwen Image, Wan 2.2, SDXL, Z-Image, LTX, Krea 2: LoRA & DoRA for AI image generation and video.
+
+## 🧩 Related SECourses apps and posts
+
+- **[OneTrainer SD 1.5 DreamBooth / Fine Tuning Best Configs & Workflow](https://www.patreon.com/posts/97381002)**: OneTrainer configs for SD 1.5 based models DreamBooth / full fine tuning, from over 70 trainings; 8 presets from 7 GB to 48 GB VRAM with measured speeds. ([guide](https://furkangozukara.com/apps/onetrainer-sd-1-5-dreambooth-fine-tuning-best-configs-workflow/))
+- **[Musubi Tuner App: 1-Click LoRA & Fine-Tune Training With 435 Presets](https://www.patreon.com/posts/137551634)**: SECourses Musubi Tuner trains LoRAs and full fine-tunes of Qwen Image, Wan 2.2, FLUX 2, Z Image and LTX 2.3 on Windows or cloud GPUs with 435 ready presets. ([guide](https://furkangozukara.com/apps/musubi-tuner-app-1-click-lora-fine-tune-training-with-435-presets/))
+- **[Kohya FLUX Fine Tuning / DreamBooth Training Tutorial: Windows & Cloud](https://www.patreon.com/posts/112099700)**: Kohya FLUX full fine tuning / DreamBooth trains full checkpoints with configs for GPUs with as low as 8 GB VRAM, all using Torch Compile on Windows and Linux. ([guide](https://furkangozukara.com/apps/kohya-flux-fine-tuning-dreambooth-training-tutorial-windows-cloud/))
+- **[Kohya vs OneTrainer for FLUX Dev Fine-Tuning / DreamBooth: Comparison](https://www.patreon.com/posts/125631674)**: Kohya and OneTrainer compared for FLUX Dev fine-tuning: OneTrainer with EMA and a copied Kohya config gave weaker results than the best Kohya config. ([guide](https://furkangozukara.com/apps/kohya-vs-onetrainer-for-flux-dev-fine-tuning-dreambooth-comparison/))
+
+## ❓ Questions and answers
+
+**What are the best OneTrainer settings for SDXL?**
+
+The [OneTrainer SDXL presets post](https://www.patreon.com/posts/96028218) has three tested presets with the same quality: 8.5 GB, 13.5 GB and 17 GB of VRAM. The larger ones train faster.
+
+**Can I fine tune SDXL with 8 GB of VRAM in OneTrainer?**
+
+The smallest SECourses preset uses 8.5 GB of VRAM, slightly more than an 8 GB card has.
+
+**OneTrainer or Kohya for FLUX?**
+
+In our tests Kohya was the better choice for FLUX on GPUs under 40 GB. The [comparison post](https://www.patreon.com/posts/125631674) shows both.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # OneTrainer
 
 OneTrainer is a one-stop solution for all your stable diffusion training needs.
